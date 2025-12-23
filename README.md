@@ -30,3 +30,9 @@ top products, and payment behavior.
 - Pandas
 - Matplotlib
 - Seaborn
+
+## Key Insights
+- Monthly sales show a consistent upward trend.
+- Beverage products contribute the highest revenue.
+- Top 20% products generate the majority of sales.
+- Digital payments (e-wallet) are the most common method.
