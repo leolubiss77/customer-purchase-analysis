@@ -1,0 +1,4 @@
+﻿order_id;order_date;customer_id;product;category;price;quantity;payment_method
+1001;05/01/24;C001;Kopi Arabica;Beverage;25000;2;E-Wallet
+1002;05/01/24;C002;Roti Coklat;Food;12000;3;Cash
+1003;06/01/24;C001;Teh Lemon;Beverage;15000;1;QRIS
